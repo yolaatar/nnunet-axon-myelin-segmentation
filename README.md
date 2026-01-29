@@ -36,7 +36,7 @@ $env:nnUNet_results = "C:\path\to\nnUNet_results"
 
 ### 2. Data Preparation
 
-Convert your PNG images and masks to nnU-Net format:
+Convert your PNG images and masks to nnU-Net format (nii.gz):
 
 ```bash
 python scripts/prepare_dataset.py
