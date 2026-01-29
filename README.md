@@ -1,1 +1,0 @@
-# nnunet-axon-myelin-segmentation
