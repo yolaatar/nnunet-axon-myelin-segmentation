@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+.venv/
+.venv-nnunet/
+venv/
+ENV/
+
+# Data directories (too large for Git)
+../nnUNet_raw/
+../nnUNet_results/
+../nnUNet_preprocessed/
+../preds_*/
+../imagesTs_png/
+../labelsTs_png/
+../dataset_nnunet/
+../mikula_dataset/
+
+# Screenshots
+../screenshots/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
